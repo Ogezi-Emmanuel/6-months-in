@@ -1,0 +1,35 @@
+{
+  "herName": "Ifemi",
+  "anniversaryDate": "2025-11-07",
+  "photos": [
+    { "filename": "IMG_7920.JPG", "date": "2025-11-07" },
+    { "filename": "IMG_7921.JPG", "date": "2025-11-15" },
+    { "filename": "IMG_7922.JPG", "date": "2025-12-01" },
+    { "filename": "IMG_7923.JPG", "date": "2025-12-15" },
+    { "filename": "IMG_E8307.JPG", "date": "2026-01-10" },
+    { "filename": "IMG_E8308.JPG", "date": "2026-02-14" },
+    { "filename": "IMG_E8309.JPG", "date": "2026-03-05" },
+    { "filename": "IMG_E8310.JPG", "date": "2026-03-20" },
+    { "filename": "IMG_E8311.JPG", "date": "2026-04-15" },
+    { "filename": "IMG_E8312.JPG", "date": "2026-05-01" }
+  ],
+  "song": {
+    "title": "Our Song",
+    "youtubeUrl": "https://youtu.be/FVcW9Aj5R2g?si=_RI6e_635gEFkas7"
+  },
+  "private": {
+    "hint": "Hint: Two words, a promise of truth...",
+    "videoUrl": "assets/private-video.mp4",
+    "letter": "My dearest Ifemi,\n\nHappy 6-month anniversary! It feels almost surreal to think that half a year has already passed since we first started this beautiful journey together. Ifemi, from the very first moment we met, you brought a light into my life that I never knew I was missing. These last six months have been filled with so much joy, growth, and love, and I wanted to take a moment to tell you just how much you mean to me.\n\nI often find myself thinking back to our early days, Ifemi. Do you remember that first hangout at the beach? I was so nervous, but the moment you smiled, all that anxiety just melted away. That was the day we officially started dating, and I'll never forget it. It was also the first time we kissed—a moment that felt like time had completely stopped. There's something about your presence that is so calming and yet so exhilarating at the same time. Since then, we've shared so many incredible moments—from laughing until our sides hurt over absolutely nothing, to those long walks where we talked about everything and nothing at all. Every single one of those memories is etched into my heart.\n\nYou have this amazing way of making even the most ordinary days feel extraordinary, Ifemi. While we haven't had the chance to fully explore the city together yet, I'm so excited for us to do that soon. I can already imagine us wandering through new streets and finding our favorite hidden spots. Whether we're on a new adventure or just sitting quietly together, I feel so incredibly lucky to have you by my side. Your kindness, your intelligence, and your beautiful soul inspire me every single day. You've shown me what it means to truly care for someone, and you've challenged me to be the best version of myself.\n\nAs we celebrate this milestone, Ifemi, I want you to know that I am so grateful for every second we've spent together. Thank you for your patience, for your support, and for simply being who you are. I cherish the deep connection we share and the way we understand each other without even having to say a word. You are my partner, my confidante, and my best friend.\n\nI am so excited for everything that lies ahead for us, Ifemi. I know that the next six months—and all the months after that—will bring even more adventures, more laughter, and even deeper love. I can't wait to continue building our story together, one memory at a time. You are my everything, and I love you more than words can express.\n\nWith all my love,\n\nPelumi.",
+    "images": [
+      "IMG_7920.JPG",
+      "IMG_7921.JPG",
+      "IMG_7922.JPG",
+      "IMG_7923.JPG",
+      "IMG_E8307.JPG",
+      "IMG_E8308.JPG",
+      "IMG_E8309.JPG",
+      "IMG_E8310.JPG"
+    ]
+  }
+}

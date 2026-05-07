@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+    <title>6 Months With Ifemi | Our Journey</title>
+    
+    <!-- Meta Tags -->
+    <meta name="description" content="Celebrating 6 beautiful months with Ifemi. A gallery of our journey together, by Pelumi.">
+    <meta property="og:title" content="6 Months With Ifemi">
+    <meta property="og:description" content="Celebrating 6 beautiful months with Ifemi. A gallery of our journey together, by Pelumi.">
+    <meta property="og:image" content="images/IMG_E8312.JPG">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://6months-with-ifemi.netlify.app">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="6 Months With Ifemi">
+    <meta name="twitter:description" content="Celebrating 6 beautiful months with Ifemi. A gallery of our journey together, by Pelumi.">
+    <meta name="twitter:image" content="images/IMG_E8312.JPG">
+    
+    <!-- Favicons -->
+    <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+
+    <!-- Preloads -->
+    <link rel="preload" href="style.css" as="style">
+    <link rel="preload" href="script.js" as="script">
+    <link rel="preload" href="config.json" as="fetch" crossorigin>
+
+    <!-- Critical CSS -->
+    <style>
+        :root {
+            --primary-purple: #6A0DAD;
+            --soft-purple: #f3e5f5;
+            --deep-purple: #4a148c;
+            --text-dark: #2d3436;
+            --bg-light: #f8f0fb;
+            --gold: #d4af37;
+        }
+
+        body, html {
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            background-color: var(--bg-light);
+            color: var(--text-dark);
+            overflow-x: hidden;
+            scroll-behavior: smooth;
+        }
+
+        .hero {
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            background: linear-gradient(rgba(255, 255, 255, 0.4), rgba(255, 255, 255, 0.4)), url('images/IMG_E8312.JPG');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            position: relative;
+            will-change: transform;
+        }
+
+        .hero h1 {
+            font-size: 3.5rem;
+            margin-bottom: 1rem;
+            color: var(--deep-purple);
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.1);
+        }
+
+        .typewriter {
+            font-size: 1.5rem;
+            font-weight: 300;
+            border-right: 2px solid var(--primary-purple);
+            white-space: nowrap;
+            overflow: hidden;
+            margin: 0 auto;
+            letter-spacing: 0.15em;
+        }
+
+        @keyframes blink {
+            from, to { border-color: transparent }
+            50% { border-color: var(--primary-purple); }
+        }
+
+        .heart-particles {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            z-index: 1000;
+        }
+
+        .section {
+            padding: 1.5rem 1rem;
+            max-width: 1200px;
+            margin: 0 auto;
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 0.8s ease-out;
+        }
+
+        .section.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* Loading Spinner */
+        #loader {
+            position: fixed;
+            top: 0; left: 0; width: 100%; height: 100%;
+            background: var(--bg-light);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            z-index: 9999;
+        }
+        .spinner {
+            width: 50px; height: 50px;
+            border: 5px solid var(--soft-purple);
+            border-top: 5px solid var(--primary-purple);
+            border-radius: 50%;
+            animation: spin 1s linear infinite;
+        }
+        @keyframes spin { 0% { transform: rotate(0deg); } 100% { transform: rotate(360deg); } }
+
+        /* Audio Player Floating */
+        .audio-player {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            background: rgba(255, 255, 255, 0.9);
+            padding: 10px;
+            border-radius: 30px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            z-index: 1001;
+            backdrop-filter: blur(5px);
+            border: 1px solid var(--soft-purple);
+        }
+    </style>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="loader"><div class="spinner"></div></div>
+    <div class="heart-particles" id="heart-container"></div>
+
+    <main>
+        <section class="hero" id="home">
+            <h1 id="hero-title">Happy 6 Months</h1>
+            <div class="typewriter" id="typewriter"></div>
+        </section>
+
+        <section class="section" id="timeline">
+            <h2 class="section-title">Our Gallery</h2>
+            <div class="gallery-grid" id="photo-timeline">
+                <!-- Photos will be injected here -->
+            </div>
+        </section>
+
+        <section class="section" id="our-song">
+            <h2 class="section-title">Our Song</h2>
+            <div class="youtube-container">
+                <iframe 
+                    id="youtube-player"
+                    src="https://www.youtube.com/embed/FVcW9Aj5R2g" 
+                    title="YouTube video player" 
+                    frameborder="0" 
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+                    allowfullscreen>
+                </iframe>
+            </div>
+        </section>
+
+        <section class="section" id="private-auth">
+            <h2 class="section-title">For Your Eyes Only</h2>
+            <p>A special place just for us. Enter the password to unlock.</p>
+            <div class="auth-form">
+                <input type="password" id="private-password" placeholder="Enter password..." aria-label="Password">
+                <button id="auth-btn">Unlock Memories</button>
+                <p id="auth-hint" class="hint"></p>
+            </div>
+        </section>
+
+        <section class="section hidden" id="private-content">
+            <div class="love-letter" id="love-letter"></div>
+            <div class="video-container">
+                <video id="private-video" playsinline controls>
+                    <source src="" type="video/mp4">
+                    Your browser does not support the video tag.
+                </video>
+            </div>
+        </section>
+    </main>
+
+    <!-- Lightbox -->
+    <div id="lightbox" class="lightbox">
+        <span class="close">&times;</span>
+        <img class="lightbox-content" id="lightbox-img" alt="Enlarged photo">
+    </div>
+
+    <script src="secrets.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
